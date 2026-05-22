@@ -8,18 +8,6 @@ This page is written for teams searching for a better way to manage pull request
 
 ---
 
-## SEO summary (for GitHub Pages or static hosting)
-
-**Suggested page title:** PRBoard | Pull Request Board for GitHub and GitLab Teams
-
-**Suggested meta description:** PRBoard puts every pull request on one board for GitHub and GitLab teams. Review in the app, track SLAs, use team feed and stats, and ship faster without chasing reviews in chat.
-
-**Primary SEO keywords:** pull request board, PR board, code review tool, GitHub pull request management, GitLab merge request board, engineering team workflow, PR review SLA, inline code review, developer productivity, software team collaboration
-
-**Secondary SEO keywords:** kanban PR board, review leaderboard, Slack PR alerts, AI code review assistant, fair code review load, pull request tracking, merge request workflow, startup engineering tools, SaaS code review
-
----
-
 ## What is PRBoard?
 
 PRBoard is a SaaS product that sits on top of GitHub and GitLab. It is not a replacement for your git platform. Repositories, branches, and files remain where they already live. PRBoard adds a clear board view, an in app review experience, notifications, and reports so everyone knows which pull requests need attention and who should review next.
@@ -219,19 +207,6 @@ About page: [https://prboard.io/about](https://prboard.io/about)
 4. Invite your team and open the board
 
 Questions? Contact **notify@prboard.io**
-
----
-
-## Hosting this file on GitHub
-
-You can publish this markdown on **GitHub Pages** from your repository:
-
-1. Save this file as `docs/index.md` or enable Pages on the `/docs` folder
-2. In repo **Settings → Pages**, set source to the `docs` branch or folder
-3. Add a custom domain if you use a subdomain for SEO content
-4. Link to [https://prboard.io](https://prboard.io) as the canonical product site
-
-For best SEO, also keep your main marketing site at **prboard.io** with the live app meta tags and sitemap.
 
 ---
 
